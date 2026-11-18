@@ -1,0 +1,9 @@
+# Python 3.11+ (tested on 3.13)
+rdflib==7.6.0
+pypdf==6.17.0
+numpy==2.5.3
+pandas==3.0.5
+streamlit==1.67.0
+ollama==0.6.3
+pyyaml==6.0.3
+pytest==9.1.1

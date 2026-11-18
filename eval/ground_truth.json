@@ -1,0 +1,18 @@
+[
+  {"question": "Aké fantasy knihy máte?", "type": "catalog",
+   "expected_facts": ["Harry Potter and the Philosopher's Stone", "The Hobbit", "The Lord of the Rings", "Slovenské rozprávky"]},
+  {"question": "Čo napísal Karel Čapek?", "type": "catalog", "expected_facts": ["R.U.R.", "War with the Newts"]},
+  {"question": "Ktoré knihy sú po slovensky?", "type": "catalog", "expected_facts": ["Nech svieti slnko", "Slovenské rozprávky"]},
+  {"question": "Koľko stojí The Hobbit a koľko kusov je na sklade?", "type": "catalog", "expected_facts": ["14.90", "na sklade 12"]},
+  {"question": "Aké krimi romány máte?", "type": "catalog", "expected_facts": ["Death on the Nile", "Murder on the Orient Express"]},
+  {"question": "Ktoré knihy napísal Stephen King?", "type": "catalog", "expected_facts": ["It", "The Shining"]},
+  {"question": "Ktoré objednávky sú veľké?", "type": "catalog", "expected_facts": ["order_001", "order_005", "order_007", "order_009"]},
+  {"question": "Aké objednávky má Martina?", "type": "catalog", "expected_facts": ["order_001"]},
+  {"question": "Ktoré knihy vydalo Slovart?", "type": "catalog", "expected_facts": ["Nech svieti slnko", "R.U.R.", "War with the Newts"]},
+  {"question": "Máte nejaký horor?", "type": "catalog", "expected_facts": ["It", "The Shining"]},
+  {"question": "Ktoré sci-fi knihy ponúkate?", "type": "catalog", "expected_facts": ["1984", "War with the Newts"]},
+  {"question": "Ktoré knihy máte ako e-book?", "type": "catalog", "expected_facts": ["Angels & Demons", "Adventures of Huckleberry Finn"]},
+  {"question": "Ktoré knihy napísal Dan Brown?", "type": "catalog", "expected_facts": ["The Da Vinci Code", "Angels & Demons"]},
+  {"question": "Aká je cena knihy It od Stephena Kinga?", "type": "catalog", "expected_facts": ["16.90"]},
+  {"question": "Čo napísal George Orwell a o čom je 1984?", "type": "mixed", "expected_facts": ["1984"]}
+]
