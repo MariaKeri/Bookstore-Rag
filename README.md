@@ -4,7 +4,7 @@ Lokálna RAG aplikácia, ktorá odpovedá na otázky o knihách. Kombinuje dva z
 
 ## Spustenie (macOS)
 
-Potrebuješ **Python 3.11+** (systémový `python3` z Xcode je 3.9 a nestačí): `brew install python@3.12`.
+Potrebujeme **Python 3.11+** (systémový `python3` z Xcode je 3.9 a nestačí): `brew install python@3.12`.
 
 ```bash
 # 1. závislosti
@@ -54,7 +54,7 @@ flowchart LR
 3. **Retrieval:** vektorové a BM25 výsledky sa spoja cez reciprocal rank fusion. Chunky s entitou z otázky dostanú boost a výsledky pod prahom podobnosti sa zahodia.
 4. **Generovanie:** model odpovedá iba z faktov `[F1]` a zdrojov `[S1]`. Ak odpoveď v kontexte nie je, povie to.
 
-Plná dokumentácia je v `docs/dokumentacia.docx`.
+Celá dokumentácia je v `docs/dokumentacia.docx`.
 
 ## Štruktúra
 
